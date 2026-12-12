@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonathan &amp; Stefany's Wedding</title>
+<meta name="description" content="Jonathan Berjikian &amp; Dr. Stefany Cruz are getting married! Sunday, May 23, 2027 at Occasions at Laguna Village, Laguna Beach.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stcz19.github.io/wedding/">
+<meta property="og:title" content="Jonathan &amp; Stefany's Wedding">
+<meta property="og:description" content="Sunday, May 23, 2027 · Laguna Beach, CA · Details and RSVP">
+<meta property="og:image" content="https://stcz19.github.io/wedding/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -20 40 40'%3E%3Cpath d='M6-15A15 15 0 1 0 12 10 12 12 0 1 1 6-15Z' fill='%23c9a86a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender, playful, hand-drawn; same calm single column as the reference site
+   IDEA: a crayon storybook page under a starry sky, matching the commissioned illustration
+   PICTURE: the illustration as hero, then crayon smudges, orbit rings, an envelope, a moon cake
+   COLOUR and TYPE: starlight lavender ground, periwinkle titles, deep indigo text, wish-gold accent; Gaegu throughout
+   LAYOUT: header over hero, names, invitation, RSVP envelope, schedule, getting there, travel tips, Q&A, join us */
+:root{color-scheme:light;--bg:#ffffff;--ink:#2f3e5c;--soft:#6b7a99;--title:#7a9cc6;--title2:#9fb6d6;
+--gold:#c9a86a;--deep:#a8843f;--line:#dde4ef;--paper:#ffffff;--blob:1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.45 "Gaegu","Comic Sans MS",cursive;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px);position:relative}
+.blob{opacity:var(--blob)}
+.flour{display:block;width:min(300px,70%);height:24px;margin:26px auto 0}
+.flour+h2,.flour+.sm{margin-top:18px}
+/* header */
+header{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:24px;padding:18px max(4vw,16px);max-width:1180px;margin:0 auto;position:relative;z-index:3}
+.brand{display:flex;align-items:center;gap:14px;font-weight:700;font-size:24px;letter-spacing:2.4px;text-decoration:none;white-space:nowrap}
+.brand svg{width:34px;height:34px}
+nav{display:flex;justify-content:space-around;flex-wrap:wrap;gap:4px 18px}
+nav a,nav button{font:inherit;font-size:17px;letter-spacing:1.6px;text-transform:uppercase;text-decoration:none;color:var(--ink);background:none;border:0;padding:10px 6px;cursor:pointer;min-height:44px;border-radius:8px}
+nav a:hover,nav button:hover{color:var(--title)}
+:focus-visible{outline:2px dashed var(--title);outline-offset:3px}
+/* hero */
+.hero{position:relative;max-width:1180px;margin:-6px auto 0;padding:0 max(2vw,8px)}
+.hero img{display:block;width:100%;height:auto;}
+.spark{position:absolute;width:26px;height:26px;fill:var(--gold);animation:tw 3.2s ease-in-out infinite}
+.spark.p{fill:#e9c6d0}.spark.b{fill:#b4c8e4}
+@keyframes tw{0%,100%{opacity:1;transform:scale(1) rotate(0)}50%{opacity:.35;transform:scale(.7) rotate(20deg)}}
+.names{text-align:center;padding:10px 0 0;position:relative}
+h1{margin:0;font-weight:700;font-size:clamp(38px,7.2vw,78px);line-height:1.02;letter-spacing:-1px;color:var(--title);text-wrap:balance}
+.tag{margin:14px 0 0;font-size:clamp(26px,4vw,42px);color:var(--title2);letter-spacing:-.5px}
+/* invitation */
+.invite{position:relative;text-align:center;padding:120px 0 70px}
+.invite .blob{position:absolute;left:50%;top:30px;width:min(760px,96%);transform:translateX(-52%);z-index:0}
+.invite>*:not(.blob){position:relative;z-index:1}
+.lead{font-weight:300;font-size:clamp(24px,3.2vw,32px);line-height:1.35;margin:0 0 28px}
+.when{font-weight:700;font-size:clamp(28px,3.6vw,36px);line-height:1.2;margin:0}
+.addr{font-size:clamp(20px,2.6vw,26px);margin:10px 0 0}
+.addr a{text-decoration:none;border-bottom:2px dotted var(--line)}
+.addr a:hover{border-color:var(--title)}
+/* rsvp envelope */
+.rsvp{display:flex;justify-content:center;padding:30px 0 90px}
+.env{display:block;background:none;border:0;padding:20px;cursor:pointer;position:relative;width:min(320px,80vw)}
+.env svg{width:100%;height:auto;overflow:visible;display:block}
+.env .card{transform-origin:100px 80px;transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.env .h{transition:transform .6s cubic-bezier(.3,1.4,.5,1),opacity .4s;transform-box:fill-box;transform-origin:center}
+.env:hover .card,.env:focus-visible .card{transform:scale(1.14)}
+.env:hover .h1,.env:focus-visible .h1{transform:translate(14px,-22px) rotate(-14deg) scale(1.2)}
+.env:hover .h2,.env:focus-visible .h2{transform:translate(26px,-8px) rotate(12deg) scale(1.1)}
+.env:hover .h3,.env:focus-visible .h3{transform:translate(4px,-34px) rotate(8deg) scale(1.3)}
+.env:hover .h4,.env:focus-visible .h4{opacity:1;transform:translate(30px,-30px) scale(1)}
+/* section titles */
+h2{font-weight:400;font-size:clamp(46px,8vw,96px);line-height:1.05;letter-spacing:-2px;color:var(--title);text-align:center;margin:0 0 24px}
+h2.sm{font-size:clamp(36px,5vw,48px);letter-spacing:0;font-weight:700}
+.art{display:block;width:min(640px,100%);height:auto;margin:0 auto}
+/* schedule */
+.sched{padding:40px 0 90px}
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px;text-align:center}
+.tl::before{content:"";position:absolute;left:10%;right:10%;top:13px;height:6px;border-radius:6px;background:var(--line)}
+.tl li{list-style:none;position:relative;padding-top:40px}
+.tl li::before{content:"";position:absolute;left:50%;top:0;width:32px;height:32px;margin-left:-16px;border-radius:50%;background:var(--title2);box-shadow:0 0 0 5px var(--bg)}
+.tl b{display:block;font-size:22px;line-height:1.15}
+.tl span{display:block;font-size:18px;color:var(--soft);line-height:1.25;margin-top:4px}
+.tl ol{display:contents}
+/* getting there */
+.there{padding:30px 0 90px}
+.facts{max-width:680px;margin:22px auto 0;font-size:19px}
+.facts p{margin:0 0 10px;text-align:center}
+.facts dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:18px 0 0}
+.facts dt{font-weight:700}.facts dd{margin:0}
+.facts .note{text-align:left;margin:16px 0 0}
+.facts a{text-decoration:none;border-bottom:2px dotted var(--line)}
+/* travel teaser */
+.teaser{text-align:center;padding:30px 0 90px}
+.teaser a{font-size:clamp(22px,2.8vw,26px);text-decoration:none}
+.teaser a b{border-bottom:2px solid var(--line)}
+.teaser a:hover b{border-color:var(--title)}
+/* q&a */
+.qa{padding:20px 0 60px}
+.qa ul{padding:0;margin:40px 0 0}
+.qa li{list-style:none;display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start;margin:0 0 36px}
+.qa li svg{width:48px;height:48px;margin:6px auto 0;fill:none;stroke:var(--title2);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.qa .q{border-left:3px solid var(--line);padding:2px 0 2px 16px;font-size:19px}
+.qa .q p{margin:0}.qa .q p+p{margin-top:8px}
+.soon{color:var(--soft);font-style:italic}
+/* join */
+.join{text-align:center;padding:20px 0 60px}
+.join .big{font-weight:700;font-size:clamp(44px,6vw,64px);color:var(--deep);margin:6px 0 10px;letter-spacing:-1px}
+.join p{font-size:clamp(24px,3vw,30px);line-height:1.25;margin:0}
+footer{border-top:2px dashed var(--line);margin-top:30px}
+footer header{padding-top:24px;padding-bottom:30px}
+/* travel page */
+.tt{padding:10px 0 40px;text-align:center}
+.tt .sub{font-size:clamp(24px,3.4vw,36px);margin:0;color:var(--ink)}
+.logi{max-width:760px;margin:0 auto;padding:30px 0 60px}
+.blk{border-left:3px solid var(--line);padding:4px 0 4px 20px;margin:0 0 40px}
+.blk h3{font-weight:700;font-size:clamp(28px,3.6vw,36px);margin:0 0 8px;line-height:1.1}
+.blk p{margin:0 0 10px;font-size:19px}
+.cta{display:inline-block;margin:4px 0;padding:10px 22px;min-height:44px;border:2px solid var(--title2);border-radius:999px;text-decoration:none;font-weight:700;color:var(--ink)}
+.cta:hover{background:var(--line)}
+[hidden]{display:none!important}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:18px;padding:12px 22px;font-size:20px;opacity:0;pointer-events:none;transition:.35s;z-index:9;box-shadow:0 10px 30px rgba(47,62,92,.14)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:700px){
+ header{grid-template-columns:1fr;justify-items:center;gap:6px}
+ nav{width:100%;justify-content:space-between;gap:0}
+ nav a,nav button{font-size:15px;letter-spacing:1px;padding:10px 4px}
+ .tl{grid-template-columns:1fr;text-align:left;gap:22px;padding-left:10px}
+ .tl::before{left:24px;right:auto;top:8px;bottom:8px;width:6px;height:auto}
+ .tl li{padding:0 0 0 56px}
+ .tl li::before{left:0;top:-2px;margin-left:0}
+ .qa li{grid-template-columns:44px minmax(0,1fr);gap:12px}
+ .facts dl{grid-template-columns:1fr;gap:0}
+ .facts dd{margin-bottom:12px}
+ .qa li svg{width:36px;height:36px}
+ .invite{padding-top:70px;overflow-x:clip}
+ .invite .blob{width:165%;top:10px;transform:translateX(-50%)}
+ .spark{width:18px;height:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spark{animation:none}.env .card,.env .h{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- shared crayon defs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <filter id="crayon" x="-15%" y="-15%" width="130%" height="130%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.012 0.06" numOctaves="2" seed="4" result="w"/>
+   <feDisplacementMap in="SourceGraphic" in2="w" scale="7" xChannelSelector="R" yChannelSelector="G" result="d"/>
+   <feTurbulence type="fractalNoise" baseFrequency="0.7 0.18" numOctaves="2" seed="9" result="g"/>
+   <feColorMatrix in="g" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3 0 0 0 2.15" result="ga"/>
+   <feComposite in="d" in2="ga" operator="in"/>
+  </filter>
+  <filter id="pencil" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="2" result="g"/>
+   <feDisplacementMap in="SourceGraphic" in2="g" scale="2.2"/>
+  </filter>
+  <pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-58)"><rect width="5" height="2.9" fill="#d9e3f1"/></pattern>
+  <pattern id="hb" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-58)"><rect width="5" height="2.9" fill="#cddcf0"/></pattern>
+  <pattern id="hg" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-58)"><rect width="5" height="2.9" fill="#efe2c4"/></pattern>
+  <pattern id="hc" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-50)"><rect width="6" height="6" fill="#f8efdc"/><rect width="6" height="2" fill="#efdfbd"/></pattern>
+  <path id="st" d="M0-10C1.2-2.4 2.4-1.2 10 0 2.4 1.2 1.2 2.4 0 10-1.2 2.4-2.4 1.2-10 0-2.4-1.2-1.2-2.4 0-10Z"/>
+  <path id="ht" d="M0 4C-6-1-8-4-6-7-4-9.5-1-9 0-6.5 1-9 4-9.5 6-7 8-4 6-1 0 4Z"/>
+ </defs>
+</svg>
+
+<header>
+ <a class="brand" href="#home" aria-label="Home, May 23rd, 2027">
+  <svg viewBox="-20 -20 40 40" aria-hidden="true"><path d="M6-15A15 15 0 1 0 12 10 12 12 0 1 1 6-15Z" style="fill:var(--gold)"/><use href="#st" transform="translate(11 -10) scale(.55)" fill="#e9c6d0"/></svg>
+  May 23rd, 2027
+ </a>
+ <nav aria-label="Main">
+  <a href="#home">Home</a><a href="#qa">Q&amp;A</a><a href="#travel-tips">Travel Tips</a><a class="rsvp-link" href="https://withjoy.com/stefany-and-jonathan/rsvp" target="_blank" rel="noopener">RSVP</a>
+ </nav>
+</header>
+
+<main id="home-view">
+ <section class="hero" aria-label="Wedding illustration">
+  <img src="hero.jpg" width="1600" height="1325" alt="Illustration of two Charmander as bride and groom holding hands on a stone terrace above a moonlit Laguna Beach cove, with Jirachi flying among the stars">
+  <svg class="spark" style="left:1%;top:58%" viewBox="-10 -10 20 20" aria-hidden="true"><use href="#st"/></svg>
+  <svg class="spark p" style="right:2%;top:70%;animation-delay:-1s" viewBox="-10 -10 20 20" aria-hidden="true"><use href="#st"/></svg>
+  <svg class="spark b" style="left:6%;top:86%;animation-delay:-2s" viewBox="-10 -10 20 20" aria-hidden="true"><use href="#st"/></svg>
+  <svg class="spark" style="right:7%;top:92%;animation-delay:-.5s" viewBox="-10 -10 20 20" aria-hidden="true"><use href="#st"/></svg>
+ </section>
+
+ <div class="wrap">
+  <section class="names">
+   <h1>JONATHAN BERJIKIAN<br>&amp; DR. STEFANY CRUZ</h1>
+   <p class="tag">are getting married in Laguna Beach!</p>
+   <svg class="flour" viewBox="0 0 300 24" aria-hidden="true"><path d="M20 12H128M172 12H280" stroke="#d9c39a" stroke-width="1.5" stroke-linecap="round"/><path d="M128 12c6-7 14-7 22 0-8 7-16 7-22 0ZM172 12c-6-7-14-7-22 0 8 7 16 7 22 0Z" fill="none" stroke="#c9a86a" stroke-width="1.5"/><use href="#st" transform="translate(150 12) scale(.6)" fill="#c9a86a"/><circle cx="14" cy="12" r="2" fill="#b4c8e4"/><circle cx="286" cy="12" r="2" fill="#b4c8e4"/></svg>
+  </section>
+
+  <section class="invite">
+   <svg class="blob" viewBox="0 0 760 460" style="overflow:visible" aria-hidden="true">
+    <g filter="url(#crayon)"><path d="M120 250C80 160 190 70 330 80 470 90 640 60 690 170 730 270 600 370 430 350 280 335 160 340 120 250Z" fill="url(#hl)"/>
+    <ellipse cx="560" cy="120" rx="90" ry="70" fill="url(#hg)"/></g>
+    <ellipse cx="380" cy="238" rx="380" ry="222" fill="none" stroke-width="3" stroke-linecap="round" stroke-dasharray="1450 330" stroke-dashoffset="-260" transform="rotate(-3 380 238)" filter="url(#pencil)" style="stroke:var(--gold)"/>
+    <use href="#st" transform="translate(712 60) scale(1.3)" style="fill:var(--gold)"/>
+    <use href="#st" transform="translate(70 300) scale(.9)" fill="#e9c6d0"/>
+   </svg>
+   <p class="lead">Our hearts begin a new adventure<br>We invite you to share in our celebration</p>
+   <p class="when">Sunday, May 23rd, 2027<br>Occasions at Laguna Village</p>
+   <p class="addr"><a href="https://www.google.com/maps/search/?api=1&amp;query=Occasions+at+Laguna+Village+577+S+Coast+Hwy+Laguna+Beach+CA+92651">577 S Coast Hwy, Laguna Beach, CA 92651</a></p>
+  </section>
+
+  <section class="rsvp">
+   <a class="env rsvp-link" href="https://withjoy.com/stefany-and-jonathan/rsvp" target="_blank" rel="noopener" aria-label="RSVP on Joy">
+    <svg viewBox="0 0 220 150" aria-hidden="true">
+     <g class="card">
+      <g filter="url(#pencil)"><rect x="30" y="40" width="140" height="92" rx="4" fill="url(#hc)"/></g>
+      <path d="M34 46 100 94 166 46" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" filter="url(#pencil)"/>
+      <text x="100" y="72" text-anchor="middle" font-family="Gaegu" font-weight="700" font-size="22" fill="#2f3e5c">RSVP</text>
+      <use href="#st" transform="translate(100 96) scale(1.05)" fill="#c9a86a"/>
+     </g>
+     <use class="h h1" href="#ht" transform="translate(178 30)" fill="#c27b8f"/>
+     <use class="h h2" href="#ht" transform="translate(192 22) scale(.8)" fill="#d699a9"/>
+     <use class="h h3" href="#ht" transform="translate(186 44) scale(.7)" fill="#b56a80"/>
+     <use class="h h4" href="#st" transform="translate(200 40) scale(.6)" fill="#c9a86a" opacity="0"/>
+    </svg>
+   </a>
+  </section>
+
+  <section class="sched" aria-labelledby="sched-h">
+   <svg class="flour" viewBox="0 0 300 24" aria-hidden="true"><path d="M20 12H128M172 12H280" stroke="#d9c39a" stroke-width="1.5" stroke-linecap="round"/><path d="M128 12c6-7 14-7 22 0-8 7-16 7-22 0ZM172 12c-6-7-14-7-22 0 8 7 16 7 22 0Z" fill="none" stroke="#c9a86a" stroke-width="1.5"/><use href="#st" transform="translate(150 12) scale(.6)" fill="#c9a86a"/><circle cx="14" cy="12" r="2" fill="#b4c8e4"/><circle cx="286" cy="12" r="2" fill="#b4c8e4"/></svg>
+   <h2 id="sched-h">The Schedule</h2>
+   <svg class="art" viewBox="0 0 640 300" role="img" aria-label="A crescent moon circled by golden orbits and stars">
+    <g filter="url(#crayon)"><path d="M70 170C40 90 170 30 320 40 470 50 610 80 590 170 570 260 430 280 300 270 170 262 95 240 70 170Z" fill="url(#hb)"/>
+    <ellipse cx="470" cy="210" rx="110" ry="55" fill="url(#hl)"/></g>
+    <ellipse cx="320" cy="150" rx="210" ry="58" fill="none" stroke-width="3" stroke-dasharray="700 120" transform="rotate(-12 320 150)" filter="url(#pencil)" style="stroke:var(--gold)"/>
+    <ellipse cx="320" cy="150" rx="150" ry="40" fill="none" stroke="#efe2c4" stroke-width="2" stroke-dasharray="380 90" transform="rotate(14 320 150)" filter="url(#pencil)"/>
+    <path d="M340 70A80 80 0 1 0 372 215 64 64 0 1 1 340 70Z" fill="#e5cf9c" filter="url(#pencil)"/>
+    <use href="#st" transform="translate(430 80) scale(1.6)" fill="#fbf4e3"/><use href="#st" transform="translate(180 95)" fill="#e9c6d0"/>
+    <use href="#st" transform="translate(500 140) scale(.9)" fill="#d4b26f"/><use href="#st" transform="translate(150 200) scale(1.2)" fill="#e5cf9c"/>
+    <use href="#st" transform="translate(250 60) scale(.9)" fill="#d4b26f"/><use href="#ht" transform="translate(410 190) scale(1.1)" fill="#e9c6d0"/>
+   </svg>
+   <ol class="tl">
+    <li><b>Ceremony</b><span>5:30pm</span></li>
+    <li><b>Cocktail Hour</b><span>Right after the ceremony</span></li>
+    <li><b>Dinner &amp; Dancing</b><span>Until 10:00pm</span></li>
+    <li><b>After-Party</b><span>10:00pm to midnight<br>The Cliff Restaurant (upstairs)</span></li>
+   </ol>
+  </section>
+
+  <section class="there" aria-labelledby="there-h">
+   <svg class="flour" viewBox="0 0 300 24" aria-hidden="true"><path d="M20 12H128M172 12H280" stroke="#d9c39a" stroke-width="1.5" stroke-linecap="round"/><path d="M128 12c6-7 14-7 22 0-8 7-16 7-22 0ZM172 12c-6-7-14-7-22 0 8 7 16 7 22 0Z" fill="none" stroke="#c9a86a" stroke-width="1.5"/><use href="#st" transform="translate(150 12) scale(.6)" fill="#c9a86a"/><circle cx="14" cy="12" r="2" fill="#b4c8e4"/><circle cx="286" cy="12" r="2" fill="#b4c8e4"/></svg>
+   <h2 class="sm" id="there-h">Getting There</h2>
+   <svg class="art" viewBox="0 0 640 380" role="img" aria-label="Simple map: Occasions at Laguna Village sits on South Coast Highway beside the Pacific Ocean; Laguna Canyon Road leads inland toward John Wayne Airport">
+    <g filter="url(#crayon)"><path d="M24 128C100 160 175 205 250 250 330 298 420 335 616 352 626 360 620 372 600 374L40 374C24 372 20 360 22 340Z" fill="url(#hb)"/></g>
+    <text x="110" y="320" font-family="Gaegu" font-size="22" fill="#6b7a99">Pacific Ocean</text>
+    <path d="M10 90C110 120 200 170 280 215 360 260 460 300 630 322" fill="none" stroke-width="7" stroke-linecap="round" filter="url(#pencil)" style="stroke:var(--ink)"/>
+    <text font-family="Gaegu" font-size="17" style="fill:var(--ink)"><textPath href="#pch" startOffset="62%">S Coast Hwy</textPath></text>
+    <path id="pch" d="M10 74C110 104 200 154 280 199 360 244 460 284 630 306" fill="none"/>
+    <path d="M232 186C280 150 330 110 400 80 450 58 500 46 560 30" fill="none" stroke-width="6" stroke-linecap="round" filter="url(#pencil)" style="stroke:var(--ink)"/>
+    <path d="M548 22 572 27 556 46" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--ink)"/>
+    <text x="395" y="112" font-family="Gaegu" font-size="17" transform="rotate(-20 395 112)" style="fill:var(--ink)">Laguna Canyon Rd</text>
+    <text x="462" y="20" font-family="Gaegu" font-size="17" style="fill:var(--soft)">to John Wayne Airport</text>
+    <circle cx="318" cy="236" r="11" fill="#9fb6d6" stroke-width="4" style="stroke:var(--bg)"/>
+    <g transform="translate(330 168)"><rect x="0" y="0" width="150" height="46" rx="12" stroke="#9fb6d6" stroke-width="3" style="fill:var(--paper)"/>
+    <text x="75" y="20" text-anchor="middle" font-family="Gaegu" font-weight="700" font-size="16" fill="#7a9cc6">Occasions at</text>
+    <text x="75" y="38" text-anchor="middle" font-family="Gaegu" font-weight="700" font-size="16" fill="#7a9cc6">Laguna Village</text></g>
+    <text x="630" y="372" text-anchor="end" font-family="Gaegu" font-size="14" style="fill:var(--soft)">not to scale</text>
+   </svg>
+   <div class="facts">
+    <p>Our venue sits right on the cliffs above the ocean in Laguna Beach.</p>
+    <dl>
+     <dt>Address:</dt><dd>577 S Coast Hwy, Laguna Beach, CA 92651</dd>
+     <dt>Parking:</dt><dd>Laguna Beach Unified School District lot, <a href="https://www.google.com/maps/search/?api=1&amp;query=550+Blumont+St+Laguna+Beach+CA+92651">550 Blumont St</a> (there are no restrooms at the lot)</dd>
+     <dt>Shuttle:</dt><dd>Catch the white shuttle with the Occasions logo at the corner of Legion St and Short St (trolley stop). It will take you to the venue.</dd>
+     <dt>Closest airport:</dt><dd>John Wayne Airport (SNA), about 16 miles away</dd>
+    </dl>
+    <p class="note">Please leave extra time for Laguna Beach traffic and shuttle boarding!</p>
+    <p class="note"><b>Coming by limo or private shuttle?</b> Please don't pull into the venue's lot. Drop off at the Bus/Trolley sign at the southbound corner of Legion St and Pacific Coast Hwy (use 611 S Coast Hwy in your navigation app), and let us know ahead of time.</p>
+   </div>
+  </section>
+
+  <section class="teaser" aria-labelledby="tt-h">
+   <svg class="art" viewBox="0 0 640 280" aria-hidden="true">
+    <g filter="url(#crayon)"><path d="M80 150C60 70 200 30 330 40 470 50 600 70 580 160 560 240 420 260 300 250 170 242 96 220 80 150Z" fill="url(#hb)"/></g>
+    <path d="M140 210C230 190 330 150 430 100" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".85" filter="url(#pencil)"/>
+    <path d="M170 220C250 200 340 165 432 112" fill="none" stroke="#efe2c4" stroke-width="5" stroke-linecap="round" filter="url(#pencil)"/>
+    <use href="#st" transform="translate(445 95) scale(3.2)" fill="#e5cf9c"/>
+    <use href="#st" transform="translate(205 95) scale(1.5)" fill="#d4b26f"/><use href="#st" transform="translate(520 190)" fill="#e9c6d0"/>
+   </svg>
+   <h2 class="sm" id="tt-h" style="color:var(--ink)">Travel Tips</h2>
+   <a href="#travel-tips">Check out our <b>travel tips</b> for your<br>visit to Laguna Beach ››</a>
+  </section>
+
+  <section class="qa" id="qa" aria-labelledby="qa-h">
+   <h2 class="sm" id="qa-h" hidden>Q&amp;A</h2>
+   <svg class="art" viewBox="0 0 640 300" role="img" aria-label="Q and A">
+    <g filter="url(#crayon)"><path d="M90 160C60 70 200 20 330 30 480 40 600 80 580 170 560 260 430 285 300 278 170 272 110 240 90 160Z" fill="url(#hb)"/></g>
+    <path d="M230 90C230 60 270 50 320 50 380 50 420 62 420 110 420 160 380 175 330 175 310 175 300 174 288 172L250 200 262 166C240 158 230 140 230 110Z" stroke="#dde4ef" stroke-width="3" filter="url(#pencil)" style="fill:var(--paper)"/>
+    <text x="325" y="138" text-anchor="middle" font-family="Gaegu" font-weight="700" font-size="64" style="fill:var(--ink)">? ?</text>
+   </svg>
+   <ul>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="36" height="24" rx="3"/><path d="M7 14 24 27 41 14"/></svg>
+     <div class="q"><p><b>Q: When is the RSVP deadline?</b></p><p>A: Please <a href="https://withjoy.com/stefany-and-jonathan/rsvp" target="_blank" rel="noopener">RSVP</a> by February 1st, 2027 at the latest so we can have a headcount.</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 36C8 29 5 24 7 19 9 14 15 14 17 19 19 14 25 14 27 19 29 24 26 29 17 36Z"/><path d="M32 24C27 20 26 17 27 15 28 12 32 12 33 15 34 12 38 12 39 15 40 18 38 21 32 24Z"/></svg>
+     <div class="q"><p><b>Q: Can I bring a date?</b></p><p>A: Please check your invite for your +1!</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="13"/><path d="M19 24h.1M29 24h.1M19 31c3 3 7 3 10 0M24 13c0-4 3-6 5-5"/></svg>
+     <div class="q"><p><b>Q: Are kids welcome?</b></p><p>A: While we adore your little ones, due to venue limitations, we have chosen to make our wedding an adults-only celebration. We hope this gives you an opportunity to relax and enjoy a special evening with us. Thank you for your understanding, and we look forward to celebrating together!</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30v-6l5-8h22l7 8h2v6z"/><circle cx="14" cy="32" r="4"/><circle cx="34" cy="32" r="4"/><path d="M13 23h24"/></svg>
+     <div class="q"><p><b>Q: How do I get there, and where do I park?</b></p><p>A: Please park at the Laguna Beach Unified School District lot (550 Blumont St), then catch the white Occasions shuttle at the corner of Legion St and Short St (trolley stop). It will take you to the venue. Leave a little extra time for traffic and shuttle boarding! The closest airport is John Wayne Airport (SNA), about 16 miles away. Check out our <a href="#travel-tips">travel tips</a> for more!</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12v26M6 30h36v8M42 30v-6a6 6 0 0 0-6-6H22v12"/><circle cx="14" cy="23" r="4"/></svg>
+     <div class="q"><p><b>Q: Where should I stay?</b></p><p>A: We have a room block at the Hilton Garden Inn Dana Point Doheny Beach, just down the coast from Laguna Beach. <a href="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=SNADBGI&amp;groupCode=CBWB&amp;arrivaldate=2027-05-22&amp;departuredate=2027-05-25&amp;cid=OM,WW,HILTONLINK,EN,DirectLink&amp;fromId=HILTONLINKDIRECT">Book a room in our block here</a> by April 22, 2027! You can find more details in our <a href="#travel-tips">travel tips</a>.</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30 8A14 14 0 1 0 40 30 11 11 0 1 1 30 8Z"/><path d="M12 10v4M10 12h4M38 40v4M36 42h4"/></svg>
+     <div class="q"><p><b>Q: Is the wedding indoors or outdoors?</b></p><p>A: Outdoors! The ceremony and reception will be on the venue's oceanfront terrace. Evenings by the ocean can get cool and breezy, so bring a light layer.</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 6l-4 10 4 3-8 23h28l-8-23 4-3-4-10"/><path d="M18 6c2 4 10 4 12 0"/></svg>
+     <div class="q"><p><b>Q: What should I wear?</b></p><p>A: We'd love to see you in shades of blue and purple, like a starry night sky ✨</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="9" r="3.5"/><path d="M10 17h28M24 17v12l-7 13M24 29l7 13"/></svg>
+     <div class="q"><p><b>Q: Are the ceremony and reception accessible?</b></p><p>A: Please let us know in your RSVP if you need any accessibility accommodations.</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="20" width="32" height="20" rx="2"/><path d="M6 14h36v6H6zM24 14v26M24 14c-4-8-12-6-10-1M24 14c4-8 12-6 10-1"/></svg>
+     <div class="q"><p><b>Q: Is there a registry?</b></p><p class="soon">A: We'll share this soon ♡</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M19 19c0-4 3-6 5-6 3 0 5 2 5 5 0 4-5 4-5 8M24 33h.1"/></svg>
+     <div class="q"><p><b>Q: Who should I contact with questions?</b></p><p>A: Please text Stefany or Jonathan with questions.</p></div></li>
+   </ul>
+  </section>
+ </div>
+</main>
+
+<main id="travel-view" hidden>
+ <div class="wrap">
+  <section class="tt">
+   <svg class="art" viewBox="0 0 640 280" aria-hidden="true">
+    <g filter="url(#crayon)"><path d="M80 150C60 70 200 30 330 40 470 50 600 70 580 160 560 240 420 260 300 250 170 242 96 220 80 150Z" fill="url(#hl)"/></g>
+    <path d="M380 70A70 70 0 1 0 410 200 56 56 0 1 1 380 70Z" fill="#e5cf9c" filter="url(#pencil)"/>
+    <use href="#st" transform="translate(200 100) scale(1.4)" fill="#d4b26f"/><use href="#st" transform="translate(470 90)" fill="#e9c6d0"/><use href="#st" transform="translate(500 200) scale(1.2)" fill="#d4b26f"/>
+   </svg>
+   <h2 style="color:var(--ink)">Travel Tips</h2>
+   <p class="sub">Check out our travel tips for your visit to Laguna Beach ~</p>
+  </section>
+  <section class="logi" aria-labelledby="logi-h">
+   <svg class="flour" viewBox="0 0 300 24" aria-hidden="true"><path d="M20 12H128M172 12H280" stroke="#d9c39a" stroke-width="1.5" stroke-linecap="round"/><path d="M128 12c6-7 14-7 22 0-8 7-16 7-22 0ZM172 12c-6-7-14-7-22 0 8 7 16 7 22 0Z" fill="none" stroke="#c9a86a" stroke-width="1.5"/><use href="#st" transform="translate(150 12) scale(.6)" fill="#c9a86a"/><circle cx="14" cy="12" r="2" fill="#b4c8e4"/><circle cx="286" cy="12" r="2" fill="#b4c8e4"/></svg>
+   <h2 class="sm" id="logi-h">Travel Logistics</h2>
+   <div class="blk"><h3>Getting to Laguna Beach…</h3>
+    <p>The closest airport is <b>John Wayne Airport (SNA)</b> in Orange County, about 16 miles from Laguna Beach. Long Beach (LGB) and Los Angeles (LAX) are farther away but can have more flight options.</p></div>
+   <div class="blk"><h3>Getting around</h3>
+    <p>There's no train from the airport to Laguna Beach, so plan on a rideshare, taxi, or rental car.</p></div>
+   <div class="blk"><h3>Getting to the venue</h3>
+    <p><b>Occasions at Laguna Village</b><br>577 S Coast Hwy, Laguna Beach, CA 92651</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Occasions+at+Laguna+Village+577+S+Coast+Hwy+Laguna+Beach+CA+92651">Open in Google Maps ››</a></p>
+    <p><b>Parking:</b> Please park at the Laguna Beach Unified School District lot, 550 Blumont St. There are no restrooms at the lot. <a href="https://www.google.com/maps/search/?api=1&amp;query=550+Blumont+St+Laguna+Beach+CA+92651">Open in Google Maps ››</a></p>
+    <p><b>Shuttle:</b> Catch the white shuttle with the Occasions logo at the corner of Legion St and Short St (trolley stop). It will take you to the venue. Please leave extra time for Laguna Beach traffic and shuttle boarding.</p>
+    <p><b>Limo or private shuttle:</b> Please don't pull into the venue's lot. Drop off at the Bus/Trolley sign at the southbound corner of Legion St and Pacific Coast Hwy (use 611 S Coast Hwy in your navigation app), and let us know ahead of time.</p></div>
+   <div class="blk"><h3>Where to stay</h3>
+    <p>We have a room block at the <b>Hilton Garden Inn Dana Point Doheny Beach</b>, just down the coast from Laguna Beach.</p>
+    <p>34402 Pacific Coast Hwy, Dana Point, CA 92629<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Hilton+Garden+Inn+Dana+Point+Doheny+Beach+34402+Pacific+Coast+Hwy+Dana+Point+CA+92629">Open in Google Maps ››</a></p>
+    <p><a class="cta" href="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=SNADBGI&amp;groupCode=CBWB&amp;arrivaldate=2027-05-22&amp;departuredate=2027-05-25&amp;cid=OM,WW,HILTONLINK,EN,DirectLink&amp;fromId=HILTONLINKDIRECT">Book a room in our block ››</a></p>
+    <p>The booking link is set up for May 22 to May 25, 2027. Please book by <b>April 22, 2027</b>, the last day to reserve in our block!</p></div>
+  </section>
+ </div>
+</main>
+
+<div class="wrap">
+ <section class="join">
+  <svg class="art" viewBox="0 0 640 300" role="img" aria-label="A three-tier celestial wedding cake with a crescent moon topper">
+   <g filter="url(#crayon)"><path d="M100 170C70 80 210 30 330 40 480 50 600 90 570 180 545 255 420 280 300 272 180 266 120 240 100 170Z" fill="url(#hb)"/></g>
+   <g stroke="#7a9cc6" stroke-width="3" stroke-linejoin="round" filter="url(#pencil)" style="fill:var(--paper)">
+    <rect x="235" y="200" width="170" height="60" rx="8"/><rect x="260" y="148" width="120" height="54" rx="8"/><rect x="285" y="104" width="70" height="46" rx="8"/>
+   </g>
+   <g fill="none" stroke="#9fb6d6" stroke-width="2.5" stroke-linecap="round">
+    <path d="M240 220c20 10 40 10 60 0s40-10 60 0 30 10 40 0"/><path d="M265 166c15 8 30 8 45 0s30-8 45 0 15 6 20 0"/><path d="M290 120c10 6 20 6 30 0s20-6 30 0"/>
+   </g>
+   <path d="M330 52A28 28 0 1 0 342 100 22 22 0 1 1 330 52Z" fill="#e5cf9c" stroke="#c9a86a" stroke-width="2"/>
+   <use href="#st" transform="translate(250 180) scale(.6)" fill="#e5cf9c"/><use href="#st" transform="translate(395 175) scale(.6)" fill="#e5cf9c"/>
+   <use href="#st" transform="translate(320 232) scale(.7)" fill="#c9a86a"/><use href="#st" transform="translate(440 80) scale(1.2)" fill="#d4b26f"/><use href="#st" transform="translate(190 110)" fill="#e9c6d0"/>
+  </svg>
+  <svg class="flour" viewBox="0 0 300 24" aria-hidden="true"><path d="M20 12H128M172 12H280" stroke="#d9c39a" stroke-width="1.5" stroke-linecap="round"/><path d="M128 12c6-7 14-7 22 0-8 7-16 7-22 0ZM172 12c-6-7-14-7-22 0 8 7 16 7 22 0Z" fill="none" stroke="#c9a86a" stroke-width="1.5"/><use href="#st" transform="translate(150 12) scale(.6)" fill="#c9a86a"/><circle cx="14" cy="12" r="2" fill="#b4c8e4"/><circle cx="286" cy="12" r="2" fill="#b4c8e4"/></svg>
+  <p class="big">Join us!</p>
+  <p>Sunday,<br>May 23rd, 2027</p>
+ </section>
+</div>
+
+<footer>
+ <header>
+  <a class="brand" href="#home" aria-label="Home, May 23rd, 2027"><svg viewBox="-20 -20 40 40" aria-hidden="true"><path d="M6-15A15 15 0 1 0 12 10 12 12 0 1 1 6-15Z" style="fill:var(--gold)"/></svg>May 23rd, 2027</a>
+  <nav aria-label="Footer">
+   <a href="#home">Home</a><a href="#qa">Q&amp;A</a><a href="#travel-tips">Travel Tips</a><a class="rsvp-link" href="https://withjoy.com/stefany-and-jonathan/rsvp" target="_blank" rel="noopener">RSVP</a>
+  </nav>
+ </header>
+</footer>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+ const home = document.getElementById('home-view'), travel = document.getElementById('travel-view');
+ const toast = document.querySelector('.toast');
+ let tTimer;
+ const say = msg => { toast.textContent = msg; toast.classList.add('on'); clearTimeout(tTimer); tTimer = setTimeout(() => toast.classList.remove('on'), 2600); };
+ const route = () => {
+  const h = location.hash.slice(1);
+  const isTravel = h === 'travel-tips';
+  travel.hidden = !isTravel; home.hidden = isTravel;
+  document.title = isTravel ? "Travel Tips · Jonathan & Stefany" : "Jonathan & Stefany's Wedding";
+  if (h === 'qa') { requestAnimationFrame(() => document.getElementById('qa').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'})); }
+  else window.scrollTo({top: 0, behavior: 'auto'});
+ };
+ document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]');
+  if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); route(); }
+ });
+ addEventListener('hashchange', route);
+ route();
+}
+</script>
+</body>
+</html>
